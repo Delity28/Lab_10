@@ -22,7 +22,7 @@ public abstract class Employee {
 
 		f1.name = "Факультет компьютерных наук";
 
-		inst.name = "ПиИТ";
+		inst.name = "ИС";
 		inst.address = "г. Воронеж, Университетская площадь, 1";
 
 		dean.ssNo = 1001;
@@ -30,13 +30,13 @@ public abstract class Employee {
 		dean.email = "dean@cs.vsu.ru";
 		counter++;
 
-		lec.ssNo = 2001;
-		lec.name = "Нужных А.В.";
-		lec.email = "nyzhnix@cs.vsu.ru";
+		lec.ssNo = 2032;
+		lec.name = "Самодуров А.С.";
+		lec.email = "employee@cs.vsu.ru";
 		lec.fieldOfStudy = "Linux";
-		counter++; // Увеличиваем счетчик сотрудников
+		counter++;
 
-		c.name = "Основы Linux";
+		c.name = "Операционные системы";
 		c.id = 101;
 		c.hours = 4.0f;
 
@@ -67,6 +67,5 @@ public abstract class Employee {
 		System.out.println("--------------------------------------------------");
 		System.out.println("Общее количество сотрудников в системе: " + counter);
 		System.out.println("==================================================");
-
 	}
 }

@@ -41,4 +41,4 @@
 ### 5. Диаграмма классов после реинженеринга (Class Diagram)
 Получена обратным проектированием из Java-кода. Набор классов и связей совпал с исходной моделью, то есть код соответствует проекту. Отличия касаются только представления: ассоциации отображены через атрибуты-поля, добавлены служебные элементы, сгенерированные из кода.
 
-![Class Diagram (reverse engineering)](./diagrams/class_diagram_reverse.png)
+![Class Diagram (reverse engineering)](./diagrams/class_diagram_reversed.png)
