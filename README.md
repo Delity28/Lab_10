@@ -21,24 +21,24 @@
 ### 1. Диаграмма классов (Class Diagram)
 Основа модели. Иерархия сотрудников построена на обобщении: абстрактный класс Employee наследуют AdministrativeEmployee и ResearchAssociate, а Lecturer специализирует ResearchAssociate. Университет агрегирует факультеты, факультет композицией включает кафедры (Institute). Роль dean связывает Employee с Faculty. Участие научных сотрудников в проектах вынесено в ассоциативный класс Participation с атрибутом hours, а связь teaches соединяет Lecturer и Course.
 
-![Class Diagram](../diagrams/class_diagram.png)
+![Class Diagram](./diagrams/class_diagram.png)
 
 ### 2. Диаграмма вариантов использования (Use Case Diagram)
 Показывает функции системы с точки зрения ролей. Акторы повторяют иерархию Employee: общие возможности доступны всем сотрудникам, а специфичные только административному персоналу, научным сотрудникам и преподавателям. Между сценариями использованы связи include и extend.
 
-![Use Case Diagram](../diagrams/use_case_diagram.png)
+![Use Case Diagram](./diagrams/use_case_diagram.png)
 
 ### 3. Диаграмма последовательности (Sequence Diagram)
 Описывает сценарий «создание факультета и запуск исследовательского проекта»: создание факультета и кафедры, назначение декана, привязка сотрудника к кафедре и вступление в проект с созданием Participation. Ветка alt проверяет корректность количества часов.
 
-![Sequence Diagram](../diagrams/sequence_diagram.png)
+![Sequence Diagram](./diagrams/sequence_diagram.png)
 
 ### 4. Диаграмма деятельности (Activity Diagram)
 Отражает процесс «преподаватель ведёт курс и участвует в проекте» с дорожками AdministrativeEmployee, Lecturer и System. Содержит ветвление по типу сотрудника, параллельные потоки (создание курса и выбор проекта) и цикл повторного ввода часов.
 
-![Activity Diagram](../diagrams/activity_diagram.png)
+![Activity Diagram](./diagrams/activity_diagram.png)
 
 ### 5. Диаграмма классов после реинженеринга (Class Diagram)
 Получена обратным проектированием из Java-кода. Набор классов и связей совпал с исходной моделью, то есть код соответствует проекту. Отличия касаются только представления: ассоциации отображены через атрибуты-поля, добавлены служебные элементы, сгенерированные из кода.
 
-![Class Diagram (reverse engineering)](../diagrams/class_diagram_reverse.png)
+![Class Diagram (reverse engineering)](./diagrams/class_diagram_reverse.png)
